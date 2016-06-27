@@ -1,4 +1,4 @@
-Welcome to the MinecraftModdingDoneRight wiki! The purpose of this wiki is to explain every part of the code.
+**Welcome to the MinecraftModdingDoneRight wiki!** The purpose of this Wiki is to explain every part of the code.
 
 **Disclaimer**: As every part of this project at this moment, this is **Work in Progress**, if you want to add something or you think any part can be improved just make an Issue.
 
