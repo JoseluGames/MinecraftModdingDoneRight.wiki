@@ -2,5 +2,8 @@ Welcome to the MinecraftModdingDoneRight wiki! The purpose of this wiki is to ex
 
 ###Main classes
 
+###Creative tab
+- [Creative tab](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Creative-Tab)
+
 ###Blocks
 - [Simple block 1](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Simple-block-1)
