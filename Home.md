@@ -3,4 +3,4 @@ Welcome to the MinecraftModdingDoneRight wiki! The purpose of this wiki is to ex
 ###Main classes
 
 ###Blocks
-- Simple block 1: 
+- [Simple block 1](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Simple-block-1)
