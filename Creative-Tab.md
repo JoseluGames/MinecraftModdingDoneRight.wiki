@@ -3,7 +3,7 @@
 #####MMDRCreativeTab.java
 This class is the main class responsible of registering the tabs, setting an ID and initialising them.
 
-````mainRegistry(n)```` is called in the ````preInit()```` function of the ````CommonProxy````
+````mainRegistry()```` is called in the ````preInit()```` function of the ````CommonProxy````
 
 ````Java
 public class MMDRCreativeTab {
