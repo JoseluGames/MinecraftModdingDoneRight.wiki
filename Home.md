@@ -5,6 +5,9 @@
 ###Main classes
 - [Main class](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Main-class)
 
+###Language files
+- [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files)
+
 ###Creative tab
 - [Creative tab](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Creative-Tab)
 
