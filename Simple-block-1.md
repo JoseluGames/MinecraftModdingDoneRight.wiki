@@ -1,7 +1,6 @@
 ###Files:
 #####Programming
 - [java/com/jlgm/mmdr/block/MMDRBlock.java](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/java/com/jlgm/mmdr/block/MMDRBlock.java):
-- [java/com/jlgm/mmdr/block/BlockSimpleBlock1.java](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/java/com/jlgm/mmdr/block/BlockSimpleBlock1.java):
 
 #####Assets
 - [resources/assets/jlgm_mmder/blockstates/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/blockstates/simpleBlock1.json) : 
