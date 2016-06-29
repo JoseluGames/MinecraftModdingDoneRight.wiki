@@ -16,4 +16,4 @@
 
 ###Achievements
 - [Achivementes](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Achievements)
-- [Custom achievements page]() **WIP**
+- [Custom achievements page](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Custom-Achievements-Page)
