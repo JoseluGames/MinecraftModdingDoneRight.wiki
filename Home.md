@@ -3,7 +3,7 @@
 **Disclaimer**: As every part of this project at this moment, this is **Work in Progress**, if you want to add something or you think any part can be improved just make an Issue.
 
 ###Main classes
-- [Main class](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Main-class)
+- [Main class](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Main-classes)
 
 ###Language files
 - [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files)
