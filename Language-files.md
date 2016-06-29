@@ -4,10 +4,10 @@ Each language file should be name with its locale code as listed in the [Minecra
 
 To name an object you have to use this:
 #####- For blocks:
-````tile.(MODID):(UNLOCALIZED NAME).name=(TRANSLATED NAME)````
+````tile.(UNLOCALIZED NAME).name=(TRANSLATED NAME)````
 #####- For items:
-````item.(MODID):(UNLOCALIZED NAME).name=(TRANSLATED NAME)````
+````item.(UNLOCALIZED NAME).name=(TRANSLATED NAME)````
 #####- For entities:
-````entity.(MODID):(UNLOCALIZED NAME).name=(TRANSLATED NAME)````
+````entity.(UNLOCALIZED NAME).name=(TRANSLATED NAME)````
 #####- For creative tabs:
 ````itemGroup.(UNLOCALIZED NAME)=(TRANSLATED NAME)````
