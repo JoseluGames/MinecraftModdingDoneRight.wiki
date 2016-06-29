@@ -12,8 +12,8 @@
 - [Creative tab](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Creative-Tab)
 
 ###Blocks
-- [Simple block 1](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Simple-block-1)
+- [Simple block 1](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Simple-block-1) **WIP**
 
 ###Achievements
 - [Achivementes](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Achievements)
-- [Custom achievements page]()
+- [Custom achievements page]() **WIP**
