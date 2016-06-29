@@ -13,3 +13,7 @@
 
 ###Blocks
 - [Simple block 1](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Simple-block-1)
+
+###Achievements
+- [Achivementes](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Achievements)
+- [Custom achievements page]()
