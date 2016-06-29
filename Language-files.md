@@ -13,4 +13,5 @@ To name an object you have to use this:
 ````itemGroup.(UNLOCALIZED NAME)=(LOCALIZED NAME)````
 ####- For achievements:
 ````achievement.(UNLOCALIZED NAME)=(LOCALIZED TITLE)````
+
 ````achievement.(UNLOCALIZED NAME).desc=(LOCALIZED DESCRIPTION)````
