@@ -1,4 +1,3 @@
-##WIP
 ###Code breakdown
 
 #####MMDRBlock.java
@@ -100,10 +99,8 @@ Now that we have our block registered the only thing left to do is set the textu
 ````
 
 For the .png is simply the texture of our block in a 16x16 image.
-
-In our example the unlocalized name of our block is ````example_block_1````
-
-To set a localized name for your block go to [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files)
+In our example the unlocalized name of our block is ````example_block_1````.
+To set a localized name for your block go to [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files).
 
 
 ###Files:
