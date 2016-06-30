@@ -44,6 +44,27 @@ Like:
 example_block_1_ItemBlock = new ItemBlock(example_block_1);
 ````
 
+After that we are going to register the Block and the ItemBlock so Minecraft knows that they exist. This is done in the ````registerBlock()```` function wich is called in the ````init()```` function of the ````CommonProxy````:
+````Java
+GameRegistry.register((Block variable).setRegistryName(String registerName));
+GameRegistry.register((ItemBlock variable).setRegistryName((Block variable).getRegistryName()));
+````
+
+Done that we register the rendered item block so it's visible in the inventory inside ````renderBlock()````, function that we call inside the ````init()```` function of the ````ClientProxy````.
+First we need to create the renderer, to do so we use this:
+````Java
+RenderItem renderItem = Minecraft.getMinecraft().getRenderItem();
+````
+
+And to register the item with this format:
+````Java
+renderItem.getItemModelMesher().register((ItemBlock variable), int metadata, new ModelResourceLocation((MODID) + ":" + (Unlocalized Name), "inventory"));
+````
+For example:
+````Java
+renderItem.getItemModelMesher().register(example_block_1_ItemBlock, 0, new ModelResourceLocation(MMDRConstants.MODID + ":" + "example_block_1", "inventory"));
+````
+
 ###Files:
 #####Code
 - [java/com/jlgm/mmdr/block/MMDRBlock.java](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/java/com/jlgm/mmdr/block/MMDRBlock.java):
