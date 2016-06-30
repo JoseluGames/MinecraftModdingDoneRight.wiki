@@ -12,7 +12,7 @@
 - [Creative tab](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Creative-Tab)
 
 ###Blocks
-- [Basic block](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Basic-block) **WIP**
+- [Basic block](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Basic-block)
 
 ###Achievements
 - [Achivementes](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Achievements)
