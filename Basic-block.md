@@ -65,13 +65,54 @@ For example:
 renderItem.getItemModelMesher().register(example_block_1_ItemBlock, 0, new ModelResourceLocation(MMDRConstants.MODID + ":" + "example_block_1", "inventory"));
 ````
 
+Now that we have our block registered the only thing left to do is set the texture, to do so we need to create three .json files and one .png. These four files have to be named after the unlocalized name of the block. The format of the three .json files goes like this:
+- For the one inside /models/block:
+````json
+{
+	"parent": "block/cube_all",
+	"textures": {
+		"all": "jlgm_mmdr:blocks/(Unlocalized Name)"
+	}
+}
+````
+- For the one inside /models/item:
+````json
+{
+	"parent": "jlgm_mmdr:block/(Unlocalized Name)",
+	"display": {
+		"thirdperson": {
+			"rotation": [ 10, -45, 170 ],
+			"translation": [ 0, 1.5, -2.75 ],
+			"scale": [ 0.375, 0.375, 0.375 ]
+		}
+	}
+}
+````
+- And for the one inside /blockstates:
+````json
+{
+	"variants": {
+		"normal": {
+			"model": "jlgm_mmdr:(Unlocalized Name)"
+		}
+	}
+}
+````
+
+For the .png is simply the texture of our block in a 16x16 image.
+
+In our example the unlocalized name of our block is ````example_block_1````
+
+To set a localized name for your block go to [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files)
+
+
 ###Files:
 #####Code
-- [java/com/jlgm/mmdr/block/MMDRBlock.java](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/java/com/jlgm/mmdr/block/MMDRBlock.java):
+- [java/com/jlgm/mmdr/block/MMDRBlock.java](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/java/com/jlgm/mmdr/block/MMDRBlock.java)
 
 #####Assets
-- [resources/assets/jlgm_mmder/blockstates/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/blockstates/simpleBlock1.json) : 
-- [resources/assets/jlgm_mmder/models/block/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/models/block/simpleBlock1.json) : 
-- [resources/assets/jlgm_mmder/models/item/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/models/item/simpleBlock1.json) : 
-- [resources/assets/jlgm_mmder/textures/blocks/simpleBlock1.png](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/textures/blocks/simpleBlock1.png) : 
+- [resources/assets/jlgm_mmder/models/block/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/models/block/simpleBlock1.json)
+- [resources/assets/jlgm_mmder/models/item/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/models/item/simpleBlock1.json)
+- [resources/assets/jlgm_mmder/blockstates/simpleBlock1.json](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/blockstates/simpleBlock1.json)
+- [resources/assets/jlgm_mmder/textures/blocks/simpleBlock1.png](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/textures/blocks/simpleBlock1.png)
 - [resources/assets/jlgm_mmder/lang/*](https://github.com/JoseluGames/MinecraftModdingDoneRight/blob/mc-1.10/src/main/resources/assets/jlgm_mmdr/lang) : 
