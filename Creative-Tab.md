@@ -22,6 +22,8 @@ public class MMDRCreativeTab {
 }
 ````
 
+----
+
 #####CreativeTabMMDR.java
 This is where the functions of the tab are overrided (In the case of the simple creative tabs the most important function is the ```` getTabIconItem() ```` wich sets the item for the tab.
 
