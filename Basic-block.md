@@ -1,4 +1,48 @@
 ##WIP
+###Code breakdown
+
+#####MMDRBlock.java
+This class initialise and register all the blocks in our mod. For a basic block we can set all its values in this class, for more advanced block we will need a class just for that block.
+
+To make a basic block we have to create two variables of the types ````Block```` and ````ItemBlock````. For example:
+````Java
+public static Block example_block_1;
+public static ItemBlock example_block_1_ItemBlock;
+````
+
+After that, inside ````initialiseBlock()```` (that will be called inside the ````preInit()```` function of the ````CommonProxy````) we will set a value for the variable of the type ````Block```` with this format:
+````Java
+new Block(Material material).setUnlocalizedName(String unlocalizedName).setHardness(float hardness).setResistance(float resistance).setCreativeTab(CreativeTab creativeTab);
+````
+
+For example:
+
+````Java
+example_block_1 = new Block(Material.ROCK).setUnlocalizedName("example_block_1").setHardness(0.7F).setResistance(0.5F).setCreativeTab(MMDRCreativeTab.example_creative_tab_1);
+````
+
+The material is used to set some generic features for the block. The materials avalaible are listed inside the class ````net.minecraft.block.material.Material.java````.
+
+The values that can be set to the block are:
+- ````.setUnlocalizedName(String unlocalizedName)````: Set the unlocalized name for posterior localization.
+- ````.setHardness(float hardness)````: Set the hits needed to break the block (Hardness of dirt = 0.5F)
+- ````.setResistance(float resistance)````: Sets the resistance against explosions (Resistance of stone = 10.0F)
+- ````.setCreativeTab(CreativeTab creativeTab)````: Sets the creative tab this block is going to be displayed.
+- ````.setLightLevel(float lightLevel)````: Sets the cuantity of light this block emits (0.0F being 0 and 1.0F being 16)
+- ````.setLightOpacity(int lightOpacity)````: Sets the quantity light that this blocks substact (Light Opacity of ice = 3)
+- ````.setBlockUnbreakable()````: When called the block will not be breakable like bedrock.
+- ````.setHarvestLevel(String toolType, int level)````: The tool type (Axe, pickaxe, shovel, etc.) needed to break the block and the level of that tool (0 = wood, gold; 1 = stone; 2 = iron; 3 = diamond)
+- ````.setSoundType(SoundType soundType)````: Sets the sound played when walking on this block.
+
+
+And for the ItemBlock the format is this:
+````Java
+new ItemBlock(Block block);
+````
+Like:
+````Java
+example_block_1_ItemBlock = new ItemBlock(example_block_1);
+````
 
 ###Files:
 #####Code
