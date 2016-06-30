@@ -41,7 +41,7 @@ public class CreativeTabMMDR extends CreativeTabs {
 }
 ````
 
-To set a localized name go to [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files)
+To set a localized name go to [Language files](https://github.com/JoseluGames/MinecraftModdingDoneRight/wiki/Language-files).
 
 ###Files:
 ####Code
